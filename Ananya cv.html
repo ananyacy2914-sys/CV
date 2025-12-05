@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ananya CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.5em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .education-item, .project-item, .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+
+        .item-date {
+            color: #7f8c8d;
+            font-style: italic;
+            font-size: 0.9em;
+        }
+
+        .item-subtitle {
+            color: #555;
+            margin-bottom: 5px;
+        }
+
+        .tech-stack {
+            color: #3498db;
+            font-size: 0.9em;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        li {
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-category {
+            background: #ecf0f1;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .skill-category strong {
+            color: #2c3e50;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .certifications li {
+            list-style-type: circle;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+            .item-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ananya C Y</h1>
+            <div class="contact-info">
+                <span>📍 Bengaluru, Karnataka</span>
+                <span>✉️ <a href="mailto:ananyacy2914@gmail.com">ananyacy2914@gmail.com</a></span>
+                <span>📱 +91 9902257396</span>
+                <span>🔗 <a href="https://github.com/ananyacy2914-sys" target="_blank">github.com/ananyacy2914-sys</a></span>
+                <span>💼 <a href="https://www.linkedin.com/in/ananya-c-y-50647b327/ " target="_blank">LinkedIn</a></span>
+            </div>
+        </header>
+
+        <section class="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">Don Bosco Institute of Technology (VTU), Bengaluru</div>
+                        <div class="item-subtitle">B.E. in Computer Science Engineering</div>
+                    </div>
+                    <div class="item-date">2023–2027</div>
+                </div>
+                <ul>
+                    <li>CGPA: 8.67/10 (up to 4th semester)</li>
+                    <li>Coursework: Data Structures & Algorithms, DBMS, Operating Systems</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="skills">
+            <h2>Core Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Languages:</strong>
+                    C, Java, JavaScript, Bash/Shell, SQL, HTML5, CSS3
+                </div>
+                <div class="skill-category">
+                    <strong>Frontend:</strong>
+                    React, Tailwind CSS, Responsive Design
+                </div>
+                <div class="skill-category">
+                    <strong>Backend:</strong>
+                    Node.js, Express.js, REST APIs, MySQL
+                </div>
+                <div class="skill-category">
+                    <strong>Tooling:</strong>
+                    Git/GitHub, VS Code, Linux (Ubuntu), npm
+                </div>
+                <div class="skill-category">
+                    <strong>APIs:</strong>
+                    Google Maps, OpenWeatherMap (routing, real-time data)
+                </div>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>Projects</h2>
+            
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">Eco-Friendly Route Planner 🔗</div>
+                </div>
+                <div class="tech-stack">React, Node.js, MySQL</div>
+                <ul>
+                    <li>Cut route emissions by 15–20% using multi-objective shortest-path heuristics (traffic + emissions)</li>
+                    <li>Supported 100 concurrent users with 200 ms P95 latency via Maps/Weather integrations</li>
+                    <li>Shipped an impact dashboard enabling side-by-side route trade-off analysis</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">Gamified Learning Platform (Rural) 🔗</div>
+                </div>
+                <div class="tech-stack">React, Node.js, SQLite</div>
+                <ul>
+                    <li>Raised student engagement by 40% with quizzes, rewards, leaderboards, and adaptive challenges</li>
+                    <li>Built offline-first synchronization and vernacular UI for low-connectivity communities</li>
+                    <li>Delivered a 36-hour prototype selected by Smart India Hackathon reviewers</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <div class="item-title">CGPA Automation (University Result) 🔗</div>
+                </div>
+                <div class="tech-stack">Bash/Shell, Ubuntu</div>
+                <ul>
+                    <li>Automated SGPA/CGPA computation; reduced processing time by 95% for 200 students with validated inputs</li>
+                    <li>Maintained multi-semester data stores and a case-insensitive CSV-to-JSON converter for resilient pipelines</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="experience">
+            <h2>Experience & Leadership</h2>
+            
+            <div class="experience-item">
+                <div class="item-header">
+                    <div class="item-title">Academic Projects (Team/Individual)</div>
+                    <div class="item-date">2024–Present</div>
+                </div>
+                <ul>
+                    <li>Delivered three full-stack apps (React, Node.js, Express, MySQL) using REST patterns and Git-based reviews</li>
+                    <li>Automated CI-lite tasks with shell scripts; cut manual errors by 95%</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="item-header">
+                    <div class="item-title">Smart India Hackathon 2025 — Team Innovexa</div>
+                    <div class="item-date">Aug–Sept 2025</div>
+                </div>
+                <ul>
+                    <li>Selected for internal SIH; led UI/UX and API integration for a low-connectivity solution</li>
+                    <li>Architected an offline-first approach scaling to 100 users with resilient sync</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="certifications">
+            <h2>Certifications & Achievements</h2>
+            <ul>
+                <li>Tata Group Cybersecurity Analyst Job Simulation (2025)</li>
+                <li>Infosys Springboard: Front-End Web Developer (2025)</li>
+                <li>Google Cloud Skills Boost: Multiple badges; leaderboard ranking</li>
+                <li>Modern AI Masterclass (6 Projects); DBMS/Microsoft Fabric SQL</li>
+                <li>React.js — 5-Day Hands-on Workshop (2025)</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
